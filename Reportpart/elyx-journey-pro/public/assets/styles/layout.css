@@ -1,0 +1,12 @@
+.app-shell{
+  display:grid;
+  grid-template-columns: 260px 1fr;
+  grid-template-rows: 64px 1fr;
+  grid-template-areas:
+    "header header"
+    "sidebar main";
+  min-height:100vh;
+}
+header{grid-area:header;background:var(--surface);display:flex;align-items:center;justify-content:space-between;padding:0 16px;border-bottom:1px solid #202a3a}
+.sidebar{grid-area:sidebar;background:var(--surface);border-right:1px solid #202a3a;padding:12px;overflow:auto}
+.main{grid-area:main;padding:16px;overflow:auto}

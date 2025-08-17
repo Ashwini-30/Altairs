@@ -1,0 +1,674 @@
+[
+  {
+    "id": "ep_2025-W01",
+    "title": "Journey 2025-W01",
+    "start": "2025-01-01T09:00",
+    "end": "2025-01-03T21:43",
+    "summary": "99 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-01-01T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W02",
+    "title": "Journey 2025-W02",
+    "start": "2025-01-08T09:00",
+    "end": "2025-01-10T23:46",
+    "summary": "100 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-01-08T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W03",
+    "title": "Journey 2025-W03",
+    "start": "2025-01-15T09:00",
+    "end": "2025-01-18T11:27",
+    "summary": "100 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-01-15T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W04",
+    "title": "Journey 2025-W04",
+    "start": "2025-01-22T09:00",
+    "end": "2025-01-24T23:39",
+    "summary": "100 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-01-22T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W05",
+    "title": "Journey 2025-W05",
+    "start": "2025-01-29T09:00",
+    "end": "2025-01-31T01:32",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-01-29T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W06",
+    "title": "Journey 2025-W06",
+    "start": "2025-02-05T09:00",
+    "end": "2025-02-07T07:59",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-02-05T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W07",
+    "title": "Journey 2025-W07",
+    "start": "2025-02-12T09:00",
+    "end": "2025-02-14T13:48",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-02-12T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W08",
+    "title": "Journey 2025-W08",
+    "start": "2025-02-19T09:00",
+    "end": "2025-02-21T09:23",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-02-19T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W09",
+    "title": "Journey 2025-W09",
+    "start": "2025-02-26T09:00",
+    "end": "2025-02-28T12:19",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-02-26T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W10",
+    "title": "Journey 2025-W10",
+    "start": "2025-03-05T09:00",
+    "end": "2025-03-07T07:56",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-03-05T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W11",
+    "title": "Journey 2025-W11",
+    "start": "2025-03-12T09:00",
+    "end": "2025-03-14T14:31",
+    "summary": "70 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-03-12T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W12",
+    "title": "Journey 2025-W12",
+    "start": "2025-03-19T09:00",
+    "end": "2025-03-21T14:10",
+    "summary": "69 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-03-19T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W13",
+    "title": "Journey 2025-W13",
+    "start": "2025-03-26T09:00",
+    "end": "2025-03-27T22:07",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-03-26T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W14",
+    "title": "Journey 2025-W14",
+    "start": "2025-04-02T09:00",
+    "end": "2025-04-03T18:42",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-04-02T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W15",
+    "title": "Journey 2025-W15",
+    "start": "2025-04-09T09:00",
+    "end": "2025-04-10T23:31",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-04-09T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W16",
+    "title": "Journey 2025-W16",
+    "start": "2025-04-16T09:00",
+    "end": "2025-04-17T16:59",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-04-16T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W17",
+    "title": "Journey 2025-W17",
+    "start": "2025-04-23T09:00",
+    "end": "2025-04-24T14:20",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-04-23T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W18",
+    "title": "Journey 2025-W18",
+    "start": "2025-04-30T09:00",
+    "end": "2025-05-01T18:20",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-04-30T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W19",
+    "title": "Journey 2025-W19",
+    "start": "2025-05-07T09:00",
+    "end": "2025-05-08T18:29",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-05-07T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W20",
+    "title": "Journey 2025-W20",
+    "start": "2025-05-14T09:00",
+    "end": "2025-05-15T20:26",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-05-14T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W21",
+    "title": "Journey 2025-W21",
+    "start": "2025-05-21T09:00",
+    "end": "2025-05-23T02:26",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-05-21T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W22",
+    "title": "Journey 2025-W22",
+    "start": "2025-05-28T09:00",
+    "end": "2025-05-29T19:55",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-05-28T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W23",
+    "title": "Journey 2025-W23",
+    "start": "2025-06-04T09:00",
+    "end": "2025-06-05T21:33",
+    "summary": "50 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-06-04T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W24",
+    "title": "Journey 2025-W24",
+    "start": "2025-06-11T09:00",
+    "end": "2025-06-12T19:22",
+    "summary": "49 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-06-11T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W25",
+    "title": "Journey 2025-W25",
+    "start": "2025-06-18T09:00",
+    "end": "2025-06-19T07:44",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-06-18T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W26",
+    "title": "Journey 2025-W26",
+    "start": "2025-06-25T09:00",
+    "end": "2025-06-26T15:04",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-06-25T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W27",
+    "title": "Journey 2025-W27",
+    "start": "2025-07-02T09:00",
+    "end": "2025-07-03T14:10",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-07-02T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W28",
+    "title": "Journey 2025-W28",
+    "start": "2025-07-09T09:00",
+    "end": "2025-07-10T15:15",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-07-09T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W29",
+    "title": "Journey 2025-W29",
+    "start": "2025-07-16T09:00",
+    "end": "2025-07-17T13:50",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-07-16T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W30",
+    "title": "Journey 2025-W30",
+    "start": "2025-07-23T09:00",
+    "end": "2025-07-24T12:24",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-07-23T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W31",
+    "title": "Journey 2025-W31",
+    "start": "2025-07-30T09:00",
+    "end": "2025-07-31T08:57",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-07-30T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W32",
+    "title": "Journey 2025-W32",
+    "start": "2025-08-06T09:00",
+    "end": "2025-08-07T12:29",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-08-06T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W33",
+    "title": "Journey 2025-W33",
+    "start": "2025-08-13T09:00",
+    "end": "2025-08-14T19:18",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-08-13T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W34",
+    "title": "Journey 2025-W34",
+    "start": "2025-08-20T09:00",
+    "end": "2025-08-21T17:15",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-08-20T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W35",
+    "title": "Journey 2025-W35",
+    "start": "2025-08-27T09:00",
+    "end": "2025-08-28T15:56",
+    "summary": "40 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-08-27T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W36",
+    "title": "Journey 2025-W36",
+    "start": "2025-09-03T09:00",
+    "end": "2025-09-04T09:18",
+    "summary": "39 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-09-03T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W37",
+    "title": "Journey 2025-W37",
+    "start": "2025-09-10T09:00",
+    "end": "2025-09-11T07:46",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-09-10T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W38",
+    "title": "Journey 2025-W38",
+    "start": "2025-09-17T09:00",
+    "end": "2025-09-17T23:59",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-09-17T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W39",
+    "title": "Journey 2025-W39",
+    "start": "2025-09-24T09:00",
+    "end": "2025-09-25T08:30",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-09-24T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W40",
+    "title": "Journey 2025-W40",
+    "start": "2025-10-01T09:00",
+    "end": "2025-10-02T04:31",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-10-01T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W41",
+    "title": "Journey 2025-W41",
+    "start": "2025-10-08T09:00",
+    "end": "2025-10-09T03:44",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-10-08T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W42",
+    "title": "Journey 2025-W42",
+    "start": "2025-10-15T09:00",
+    "end": "2025-10-16T06:17",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-10-15T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W43",
+    "title": "Journey 2025-W43",
+    "start": "2025-10-22T09:00",
+    "end": "2025-10-23T06:48",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-10-22T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W44",
+    "title": "Journey 2025-W44",
+    "start": "2025-10-29T09:00",
+    "end": "2025-10-30T05:45",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-10-29T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W45",
+    "title": "Journey 2025-W45",
+    "start": "2025-11-05T09:00",
+    "end": "2025-11-06T03:54",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-11-05T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W46",
+    "title": "Journey 2025-W46",
+    "start": "2025-11-12T09:00",
+    "end": "2025-11-13T05:55",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-11-12T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W47",
+    "title": "Journey 2025-W47",
+    "start": "2025-11-19T09:00",
+    "end": "2025-11-20T03:05",
+    "summary": "30 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-11-19T09:00"
+      }
+    ]
+  },
+  {
+    "id": "ep_2025-W48",
+    "title": "Journey 2025-W48",
+    "start": "2025-11-26T09:00",
+    "end": "2025-11-27T07:54",
+    "summary": "29 messages exchanged.",
+    "tags": [],
+    "rationaleLinks": [
+      {
+        "type": "message",
+        "ref": "2025-11-26T09:00"
+      }
+    ]
+  }
+]

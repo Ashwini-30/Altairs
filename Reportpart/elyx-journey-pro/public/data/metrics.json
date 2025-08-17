@@ -1,0 +1,222 @@
+{
+  "adherenceByWeek": [
+    {
+      "week": 1,
+      "adherence": 99
+    },
+    {
+      "week": 2,
+      "adherence": 100
+    },
+    {
+      "week": 3,
+      "adherence": 100
+    },
+    {
+      "week": 4,
+      "adherence": 100
+    },
+    {
+      "week": 5,
+      "adherence": 85
+    },
+    {
+      "week": 6,
+      "adherence": 85
+    },
+    {
+      "week": 7,
+      "adherence": 85
+    },
+    {
+      "week": 8,
+      "adherence": 85
+    },
+    {
+      "week": 9,
+      "adherence": 85
+    },
+    {
+      "week": 10,
+      "adherence": 85
+    },
+    {
+      "week": 11,
+      "adherence": 85
+    },
+    {
+      "week": 12,
+      "adherence": 84
+    },
+    {
+      "week": 13,
+      "adherence": 75
+    },
+    {
+      "week": 14,
+      "adherence": 75
+    },
+    {
+      "week": 15,
+      "adherence": 75
+    },
+    {
+      "week": 16,
+      "adherence": 75
+    },
+    {
+      "week": 17,
+      "adherence": 75
+    },
+    {
+      "week": 18,
+      "adherence": 75
+    },
+    {
+      "week": 19,
+      "adherence": 75
+    },
+    {
+      "week": 20,
+      "adherence": 75
+    },
+    {
+      "week": 21,
+      "adherence": 75
+    },
+    {
+      "week": 22,
+      "adherence": 75
+    },
+    {
+      "week": 23,
+      "adherence": 75
+    },
+    {
+      "week": 24,
+      "adherence": 74
+    },
+    {
+      "week": 25,
+      "adherence": 70
+    },
+    {
+      "week": 26,
+      "adherence": 70
+    },
+    {
+      "week": 27,
+      "adherence": 70
+    },
+    {
+      "week": 28,
+      "adherence": 70
+    },
+    {
+      "week": 29,
+      "adherence": 70
+    },
+    {
+      "week": 30,
+      "adherence": 70
+    },
+    {
+      "week": 31,
+      "adherence": 70
+    },
+    {
+      "week": 32,
+      "adherence": 70
+    },
+    {
+      "week": 33,
+      "adherence": 70
+    },
+    {
+      "week": 34,
+      "adherence": 70
+    },
+    {
+      "week": 35,
+      "adherence": 70
+    },
+    {
+      "week": 36,
+      "adherence": 69
+    },
+    {
+      "week": 37,
+      "adherence": 65
+    },
+    {
+      "week": 38,
+      "adherence": 65
+    },
+    {
+      "week": 39,
+      "adherence": 65
+    },
+    {
+      "week": 40,
+      "adherence": 65
+    },
+    {
+      "week": 41,
+      "adherence": 65
+    },
+    {
+      "week": 42,
+      "adherence": 65
+    },
+    {
+      "week": 43,
+      "adherence": 65
+    },
+    {
+      "week": 44,
+      "adherence": 65
+    },
+    {
+      "week": 45,
+      "adherence": 65
+    },
+    {
+      "week": 46,
+      "adherence": 65
+    },
+    {
+      "week": 47,
+      "adherence": 65
+    },
+    {
+      "week": 48,
+      "adherence": 64
+    }
+  ],
+  "bpTrend": [
+    {
+      "date": "2025-01-01",
+      "systolic": 136,
+      "diastolic": 83
+    },
+    {
+      "date": "2025-03-19",
+      "systolic": 135,
+      "diastolic": 81
+    }
+  ],
+  "lipidsTrend": [
+    {
+      "date": "2025-01-01",
+      "chol": 208,
+      "ldl": 126,
+      "hdl": 45
+    },
+    {
+      "date": "2025-03-19",
+      "chol": 203,
+      "ldl": 122,
+      "hdl": 47
+    }
+  ]
+}

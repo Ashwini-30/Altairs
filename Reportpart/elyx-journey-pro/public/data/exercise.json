@@ -1,0 +1,108 @@
+[
+  {
+    "date": "2025-01-01",
+    "name": "Cardio",
+    "cardio_min": 30,
+    "distance_km": 4.2,
+    "sets": 0,
+    "reps": 0
+  },
+  {
+    "date": "2025-01-02",
+    "name": "Strength \u2014 Upper",
+    "cardio_min": 10,
+    "distance_km": 0,
+    "sets": 12,
+    "reps": 96
+  },
+    {
+      "date": "2025-01-01",
+      "name": "Cardio",
+      "cardio_min": 30,
+      "distance_km": 4.2,
+      "sets": 0,
+      "reps": 0
+    },
+    {
+      "date": "2025-01-02",
+      "name": "Strength — Upper",
+      "cardio_min": 10,
+      "distance_km": 0,
+      "sets": 12,
+      "reps": 96
+    },
+    {
+      "date": "2025-01-03",
+      "name": "Rest / Recovery",
+      "cardio_min": 0,
+      "distance_km": 0,
+      "sets": 0,
+      "reps": 0
+    },
+    {
+      "date": "2025-01-04",
+      "name": "Cardio — Interval Run",
+      "cardio_min": 25,
+      "distance_km": 3.8,
+      "sets": 0,
+      "reps": 0
+    },
+    {
+      "date": "2025-01-05",
+      "name": "Strength — Lower",
+      "cardio_min": 5,
+      "distance_km": 0,
+      "sets": 14,
+      "reps": 112
+    },
+    {
+      "date": "2025-01-06",
+      "name": "Cross Training (Cardio + Core)",
+      "cardio_min": 20,
+      "distance_km": 2.5,
+      "sets": 8,
+      "reps": 64
+    },
+    {
+      "date": "2025-01-07",
+      "name": "Cardio — Long Run",
+      "cardio_min": 45,
+      "distance_km": 7.1,
+      "sets": 0,
+      "reps": 0
+    },
+    {
+      "date": "2025-01-08",
+      "name": "Strength — Push",
+      "cardio_min": 8,
+      "distance_km": 0,
+      "sets": 10,
+      "reps": 80
+    },
+    {
+      "date": "2025-01-09",
+      "name": "Strength — Pull",
+      "cardio_min": 7,
+      "distance_km": 0,
+      "sets": 9,
+      "reps": 72
+    },
+    {
+      "date": "2025-01-10",
+      "name": "Cardio — Cycling",
+      "cardio_min": 40,
+      "distance_km": 15.3,
+      "sets": 0,
+      "reps": 0
+    },
+    {
+      "date": "2025-01-11",
+      "name": "Strength — Full Body",
+      "cardio_min": 12,
+      "distance_km": 0,
+      "sets": 15,
+      "reps": 120
+    }
+  
+  
+]

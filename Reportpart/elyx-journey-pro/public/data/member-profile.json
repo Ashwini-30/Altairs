@@ -1,0 +1,13 @@
+{
+  "id": "member_rohan",
+  "name": "Rohan Patel",
+  "dob": "1979-03-12",
+  "age": 46,
+  "residence": "Singapore",
+  "roles": [
+    "Member"
+  ],
+  "preferences": {
+    "comm": "Executive summary with drilldown"
+  }
+}

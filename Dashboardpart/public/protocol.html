@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protocols - Altairs Health</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+    body {
+      background: #f4f6f9;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+
+    header {
+      width: 100%;
+      background: #1e293b;
+      color: white;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.3rem;
+      font-weight: bold;
+    }
+    .logo img { width: 36px; height: 36px; }
+
+    /* Layout */
+    .layout {
+      display: flex;
+      flex: 1;
+      max-width: 1200px;
+      margin: 2rem auto;
+      gap: 1.5rem;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 200px;
+      background: white;
+      border-radius: 14px;
+      padding: 1rem;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .sidebar img {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      margin-bottom: 0.5rem;
+    }
+    .sidebar h2 { font-size: 1rem; margin-bottom: 0.3rem; }
+    .sidebar p { font-size: 0.8rem; color: #666; margin: 2px 0; }
+    .sidebar button {
+      margin-top: 0.5rem;
+      padding: 0.4rem 0.8rem;
+      background: #2563eb;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.8rem;
+      font-weight: 500;
+    }
+    .sidebar button:hover { background: #1e40af; }
+
+    /* Main */
+    .main { flex: 1; }
+
+    .page-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.2rem;
+    }
+    .page-header h2 { font-size: 1.4rem; }
+    .add-btn {
+      padding: 0.5rem 1rem;
+      background: #16a34a;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 0.9rem;
+      font-weight: 500;
+    }
+    .add-btn:hover { background: #15803d; }
+
+    /* Protocol Cards */
+    .protocols {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.2rem;
+    }
+    .protocol-card {
+      background: white;
+      border-radius: 14px;
+      padding: 1rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+      transition: transform 0.2s ease;
+      position: relative;
+    }
+    .protocol-card:hover { transform: translateY(-4px); }
+    .protocol-card h3 { font-size: 1.1rem; margin-bottom: 0.4rem; }
+    .protocol-status {
+      display: inline-block;
+      font-size: 0.8rem;
+      padding: 2px 8px;
+      border-radius: 6px;
+      margin-bottom: 0.6rem;
+      font-weight: 500;
+      color: white;
+    }
+    .status-Active { background: #16a34a; }
+    .status-Ongoing { background: #2563eb; }
+    .status-Paused { background: #facc15; color: #333; }
+    .status-Completed { background: #9ca3af; }
+
+    .progress-bar {
+      background: #e5e7eb;
+      border-radius: 10px;
+      height: 8px;
+      width: 100%;
+      overflow: hidden;
+      margin-bottom: 0.5rem;
+    }
+    .progress {
+      background: linear-gradient(135deg, #2563eb, #3b82f6);
+      height: 100%;
+      border-radius: 10px;
+      transition: width 0.4s ease;
+    }
+    .protocol-footer {
+      font-size: 0.8rem;
+      color: #666;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .card-actions button {
+      border: none;
+      background: none;
+      cursor: pointer;
+      font-size: 0.85rem;
+      margin-left: 6px;
+      color: #2563eb;
+    }
+    .card-actions button:hover { text-decoration: underline; }
+
+    /* Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-content {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      width: 320px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+      text-align: left;
+    }
+    .modal-content h3 { margin-bottom: 1rem; }
+    .modal-content label { font-size: 0.85rem; display: block; margin-top: 0.6rem; }
+    .modal-content input, .modal-content select {
+      width: 100%;
+      padding: 0.5rem;
+      margin-top: 0.3rem;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      font-size: 0.85rem;
+    }
+    .modal-actions {
+      margin-top: 1rem;
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.6rem;
+    }
+    .btn {
+      padding: 0.4rem 0.8rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    .btn.cancel { background: #e5e7eb; }
+    .btn.save { background: #2563eb; color: white; }
+
+    /* Footer */
+    footer {
+      background: #1e293b;
+      color: #ddd;
+      padding: 2rem;
+      margin-top: auto;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    footer h4 { margin-bottom: 0.8rem; color: #fff; }
+    footer p, footer a {
+      font-size: 0.9rem;
+      color: #bbb;
+      margin: 4px 0;
+      text-decoration: none;
+    }
+    footer a:hover { color: #fff; }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 1rem;
+      color: #fff;
+    }
+    .footer-logo img { width: 28px; height: 28px; }
+    .copyright {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #888;
+      border-top: 1px solid #444;
+      padding-top: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <div class="logo">
+      <img src="Altairs.svg" alt="Elyx Logo">
+      Altairs Dashboard
+    </div>
+  </header>
+
+  <!-- LAYOUT -->
+  <div class="layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="User Profile">
+      <h2>Rohan Mehta</h2>
+      <p>Age: 42</p>
+      <p>Gender: Male</p>
+      <p>Location: Bangalore</p>
+      <button>Edit Profile</button>
+    </aside>
+
+    <!-- Main -->
+    <main class="main">
+      <div class="page-header">
+        <h2>Protocols & Experiments</h2>
+        <button class="add-btn" id="openModal">+ Add Protocol</button>
+      </div>
+
+      <div class="protocols" id="protocolList"></div>
+    </main>
+  </div>
+
+  <!-- MODAL -->
+  <div class="modal" id="protocolModal" style="display: none;">
+    <div class="modal-content">
+      <h3 id="modalTitle">Add New Protocol</h3>
+      <input type="hidden" id="editIndex">
+      <label>Protocol Name</label>
+      <input type="text" id="protocolName">
+      
+      <label>Status</label>
+      <select id="protocolStatus">
+        <option value="Active">Active</option>
+        <option value="Ongoing">Ongoing</option>
+        <option value="Paused">Paused</option>
+        <option value="Completed">Completed</option>
+      </select>
+      
+      <label>Progress (%)</label>
+      <input type="number" id="protocolProgress" min="0" max="100" value="0">
+
+      <div class="modal-actions">
+        <button class="btn cancel" id="closeModal">Cancel</button>
+        <button class="btn save" id="saveProtocol">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <img src="Altairs.svg" alt="Elyx Logo"> Altairs Health
+        </div>
+        <p>Your personalized health operating system for longevity and performance.</p>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <p>📍 123 HealthTech Street, Bangalore, India</p>
+        <p>📧 support@altairshealth.com</p>
+        <p>📞 +91 98765 43210</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <a href="index.html">Dashboard</a><br>
+        <a href="protocols.html">Protocols</a><br>
+        <a href="chat.html">Chat</a><br>
+        <a href="reports.html">Reports</a><br>
+        <a href="notifications.html">Notifications</a>
+      </div>
+    </div>
+    <div class="copyright">
+      &copy; 2025 Altairs Health. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- SCRIPT -->
+  <script>
+    const modal = document.getElementById("protocolModal");
+    const openModal = document.getElementById("openModal");
+    const closeModal = document.getElementById("closeModal");
+    const saveProtocol = document.getElementById("saveProtocol");
+    const protocolList = document.getElementById("protocolList");
+    const modalTitle = document.getElementById("modalTitle");
+    const editIndex = document.getElementById("editIndex");
+
+    let protocols = [
+      {name: "Intermittent Fasting", status: "Active", progress: 70},
+      {name: "Strength Training", status: "Ongoing", progress: 45},
+      {name: "Sleep Optimization", status: "Paused", progress: 30}
+    ];
+
+    function renderProtocols() {
+      protocolList.innerHTML = "";
+      protocols.forEach((p, i) => {
+        protocolList.innerHTML += `
+          <div class="protocol-card">
+            <h3>${p.name}</h3>
+            <p class="protocol-status status-${p.status}">${p.status}</p>
+            <div class="progress-bar"><div class="progress" style="width: ${p.progress}%;"></div></div>
+            <div class="protocol-footer">
+              <span>${p.progress}% Complete</span>
+              <div class="card-actions">
+                <button onclick="editProtocol(${i})">Edit</button>
+                <button onclick="deleteProtocol(${i})">Delete</button>
+              </div>
+            </div>
+          </div>
+        `;
+      });
+    }
+
+    openModal.onclick = () => {
+      modal.style.display = "flex";
+      modalTitle.innerText = "Add New Protocol";
+      editIndex.value = "";
+      document.getElementById("protocolName").value = "";
+      document.getElementById("protocolStatus").value = "Active";
+      document.getElementById("protocolProgress").value = "0";
+    };
+    closeModal.onclick = () => modal.style.display = "none";
+
+    saveProtocol.onclick = () => {
+      const name = document.getElementById("protocolName").value;
+      const status = document.getElementById("protocolStatus").value;
+      const progress = document.getElementById("protocolProgress").value;
+      const index = editIndex.value;
+
+      if (!name) return alert("Please enter a protocol name!");
+
+      if (index === "") {
+        protocols.push({name, status, progress});
+      } else {
+        protocols[index] = {name, status, progress};
+      }
+      renderProtocols();
+      modal.style.display = "none";
+    };
+
+    function editProtocol(i) {
+      const p = protocols[i];
+      modal.style.display = "flex";
+      modalTitle.innerText = "Edit Protocol";
+      editIndex.value = i;
+      document.getElementById("protocolName").value = p.name;
+      document.getElementById("protocolStatus").value = p.status;
+      document.getElementById("protocolProgress").value = p.progress;
+    }
+
+    function deleteProtocol(i) {
+      if (confirm("Delete this protocol?")) {
+        protocols.splice(i, 1);
+        renderProtocols();
+      }
+    }
+
+    renderProtocols();
+  </script>
+</body>
+</html>
